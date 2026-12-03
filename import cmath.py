@@ -1,4 +1,4 @@
-#!/bin/python3
+
 
 # Task 1: ask for the monthly income
 def get_income():
